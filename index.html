@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your PDF Downloads</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: auto;
+      background: linear-gradient(120deg, #6a11cb, #2575fc);
+      animation: gradientShift 6s infinite alternate;
+    }
+
+    @keyframes gradientShift {
+      0% { background: linear-gradient(120deg, #6a11cb, #2575fc); }
+      100% { background: linear-gradient(120deg, #ff6a88, #ffcc70); }
+    }
+
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.5;
+      animation: float 8s infinite ease-in-out alternate;
+    }
+
+    .blob1 {
+      width: 400px;
+      height: 400px;
+      background: #ff6a88;
+      top: -100px;
+      left: -100px;
+    }
+
+    .blob2 {
+      width: 350px;
+      height: 350px;
+      background: #6a11cb;
+      bottom: -120px;
+      right: -80px;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(40px); }
+    }
+
+    .wrapper {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+    }
+
+    .header-image {
+      max-width: 300px;
+      width: 80%;
+    
+    }
+
+    .card {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 50px 70px;
+      border-radius: 25px;
+      backdrop-filter: blur(18px);
+      box-shadow: 0 10px 50px rgba(0, 0, 0, 0.4);
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      opacity: 0.8;
+      margin-bottom: 15px;
+    }
+
+    .download-btn {
+      display: block;
+      margin: 15px auto;
+      padding: 14px 35px;
+      font-size: 20px;
+      font-weight: 600;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      background: linear-gradient(45deg, #ff6a88, #ffcc70);
+      box-shadow: 0 0 15px #ff6a88;
+      transition: 0.25s ease;
+    }
+
+    .download-btn:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 25px #ffcc70;
+    }
+    /* Media query for devices with width 600px or less */
+@media (max-width: 600px) {
+  .card {
+    padding: 30px 20px;
+    border-radius: 15px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  .download-btn {
+    padding: 10px 25px;
+    font-size: 16px;
+  }
+
+  .header-image {
+    max-width: 200px;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+
+  <div class="wrapper">
+    <!-- Header Image (from Google Drive) -->
+    <img 
+      class="header-image" 
+      src="1000055769-removebg-preview.png" 
+      alt="Header Image" 
+    />
+
+    <div class="card">
+      <h1>Your Files Are Ready</h1>
+
+      <p>Click to download PDF – Link 1</p>
+      <a class="download-btn" 
+         href="https://drive.google.com/uc?export=download&id=1r3GR8fypkiEwkQpf_VSkI_rr-wVc16gd" 
+         target="_blank">
+         Download PDF 1
+      </a>
+
+      <p>Click to download PDF – Link 2</p>
+      <a class="download-btn" 
+         href="https://drive.google.com/uc?export=download&id=1Fd4I1VUZ9BDZbc9Q-fd3vdtAjoGLgNNg" 
+         target="_blank">
+         Download PDF 2
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
